@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-28",
+  "scraped_at": "2026-11-29",
   "source": "https://carbarsale.ie/cars",
   "cars": [
     {
@@ -288,21 +288,6 @@
       "status": "Available"
     },
     {
-      "id": 126,
-      "title": "Mercedes C-Class 2009 2.1L Diesel Elegance Sport",
-      "year": 2009,
-      "price": 3990,
-      "price_was": 4450,
-      "on_offer": true,
-      "mileage": 165000,
-      "mileage_unit": "mi",
-      "engine": "2.1L Diesel",
-      "transmission": "",
-      "url": "https://carbarsale.ie/cars/126/2009-mercedes-benz-c-class",
-      "make": "Mercedes",
-      "status": "Available"
-    },
-    {
       "id": 129,
       "title": "Renault Captur 2014 1.5 Diesel Automatic NEW NCT",
       "year": 2014,
@@ -409,12 +394,12 @@
     }
   ],
   "stats": {
-    "total_cars": 27,
-    "available": 26,
+    "total_cars": 26,
+    "available": 25,
     "deposit_taken": 1,
-    "on_offer": 15,
-    "aum_available_eur": 281040,
-    "aum_all_eur": 286390,
-    "avg_price_eur": 10607
+    "on_offer": 14,
+    "aum_available_eur": 277050,
+    "aum_all_eur": 282400,
+    "avg_price_eur": 10862
   }
 }

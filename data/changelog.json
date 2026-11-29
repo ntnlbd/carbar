@@ -2654,5 +2654,13 @@
     "carId": "-",
     "title": "-",
     "details": "No changes since last check."
+  },
+  {
+    "date": "2026-11-29",
+    "type": "Sold",
+    "carId": 126,
+    "title": "Mercedes C-Class 2009 2.1L Diesel Elegance Sport",
+    "price": 3990,
+    "details": "No longer listed (sold or removed): Mercedes C-Class 2009 2.1L Diesel Elegance Sport - EUR 3990"
   }
 ]

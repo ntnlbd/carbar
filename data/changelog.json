@@ -2662,5 +2662,41 @@
     "title": "Mercedes C-Class 2009 2.1L Diesel Elegance Sport",
     "price": 3990,
     "details": "No longer listed (sold or removed): Mercedes C-Class 2009 2.1L Diesel Elegance Sport - EUR 3990"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "New listing",
+    "carId": 143,
+    "title": "Mercedes E-Class 2014 AMG Sport 2.1L Diesel Auto",
+    "details": "New listing added: Mercedes E-Class 2014 AMG Sport 2.1L Diesel Auto - EUR 9990"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "New listing",
+    "carId": 142,
+    "title": "Toyota Corolla 2003 1.6 Petrol Automatic NCT 05.27",
+    "details": "New listing added: Toyota Corolla 2003 1.6 Petrol Automatic NCT 05.27 - EUR 2450"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "Price change",
+    "carId": 140,
+    "title": "VW Polo 2015 1.2 TSI 90hp Comfortline + Automatic",
+    "details": "Price changed: EUR 9350 -> EUR 8990"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "Offer",
+    "carId": 140,
+    "title": "VW Polo 2015 1.2 TSI 90hp Comfortline + Automatic",
+    "price": 8990,
+    "details": "On offer: EUR 8990 (down from EUR 9350)"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "New listing",
+    "carId": 141,
+    "title": "Skoda Superb 2017 1.6 Diesel Automatic",
+    "details": "New listing added: Skoda Superb 2017 1.6 Diesel Automatic - EUR 15550"
   }
 ]

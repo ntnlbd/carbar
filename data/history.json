@@ -1078,5 +1078,15 @@
     "aumAvailable": 304680,
     "aumAll": 310030,
     "avgPrice": 10691
+  },
+  {
+    "date": "2026-12-03",
+    "total": 27,
+    "available": 27,
+    "depositTaken": 0,
+    "onOffer": 15,
+    "aumAvailable": 302230,
+    "aumAll": 302230,
+    "avgPrice": 11194
   }
 ]

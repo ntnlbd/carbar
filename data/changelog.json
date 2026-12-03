@@ -2705,5 +2705,21 @@
     "carId": "-",
     "title": "-",
     "details": "No changes since last check."
+  },
+  {
+    "date": "2026-12-03",
+    "type": "Sold",
+    "carId": 142,
+    "title": "Toyota Corolla 2003 1.6 Petrol Automatic NCT 05.27",
+    "price": 2450,
+    "details": "No longer listed (sold or removed): Toyota Corolla 2003 1.6 Petrol Automatic NCT 05.27 - EUR 2450"
+  },
+  {
+    "date": "2026-12-03",
+    "type": "Sold",
+    "carId": 138,
+    "title": "\ud83d\udd39DEPOSIT TAKEN\ud83d\udd39",
+    "price": 5350,
+    "details": "No longer listed (sold or removed): \ud83d\udd39DEPOSIT TAKEN\ud83d\udd39 - EUR 5350"
   }
 ]

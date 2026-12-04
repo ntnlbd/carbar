@@ -2721,5 +2721,20 @@
     "title": "\ud83d\udd39DEPOSIT TAKEN\ud83d\udd39",
     "price": 5350,
     "details": "No longer listed (sold or removed): \ud83d\udd39DEPOSIT TAKEN\ud83d\udd39 - EUR 5350"
+  },
+  {
+    "date": "2026-12-04",
+    "type": "Price change",
+    "carId": 74,
+    "title": "BMW 520D M SPORT GT 2014 GRAN TURISMO AUTO",
+    "details": "Price changed: EUR 11550 -> EUR 11990"
+  },
+  {
+    "date": "2026-12-04",
+    "type": "Offer ended",
+    "carId": 74,
+    "title": "BMW 520D M SPORT GT 2014 GRAN TURISMO AUTO",
+    "price": 11990,
+    "details": "Offer ended: now EUR 11990 (was on offer from EUR 11990)"
   }
 ]

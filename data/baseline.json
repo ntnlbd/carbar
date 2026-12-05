@@ -1,22 +1,7 @@
 {
-  "scraped_at": "2026-12-04",
+  "scraped_at": "2026-12-05",
   "source": "https://carbarsale.ie/cars",
   "cars": [
-    {
-      "id": 82,
-      "title": "Audi A4 S Line Ultra 2017 Manual NEW NCT Belt Done",
-      "year": 2017,
-      "price": 12990,
-      "price_was": 13550,
-      "on_offer": true,
-      "mileage": 139000,
-      "mileage_unit": "mi",
-      "engine": "2.0L Diesel",
-      "transmission": "Manual",
-      "url": "https://carbarsale.ie/cars/82/2017-audi-a4",
-      "make": "Audi",
-      "status": "Available"
-    },
     {
       "id": 141,
       "title": "Skoda Superb 2017 1.6 Diesel Auto NEW NCT LOW KM",
@@ -30,6 +15,36 @@
       "transmission": "Auto",
       "url": "https://carbarsale.ie/cars/141/2017-skoda-superb",
       "make": "Skoda",
+      "status": "Available"
+    },
+    {
+      "id": 78,
+      "title": "Volkswagen Golf 2016 GTE Auto Finance Available",
+      "year": 2016,
+      "price": 15990,
+      "price_was": 16990,
+      "on_offer": true,
+      "mileage": 77000,
+      "mileage_unit": "km",
+      "engine": "1.4L Petrol Plug-in Hybrid",
+      "transmission": "Auto",
+      "url": "https://carbarsale.ie/cars/78/2016-volkswagen-golf",
+      "make": "Volkswagen",
+      "status": "Available"
+    },
+    {
+      "id": 82,
+      "title": "Audi A4 S Line Ultra 2017 Manual NEW NCT Belt Done",
+      "year": 2017,
+      "price": 12990,
+      "price_was": 13550,
+      "on_offer": true,
+      "mileage": 139000,
+      "mileage_unit": "mi",
+      "engine": "2.0L Diesel",
+      "transmission": "Manual",
+      "url": "https://carbarsale.ie/cars/82/2017-audi-a4",
+      "make": "Audi",
       "status": "Available"
     },
     {
@@ -120,21 +135,6 @@
       "transmission": "Auto",
       "url": "https://carbarsale.ie/cars/74/2014-bmw-5-series",
       "make": "BMW",
-      "status": "Available"
-    },
-    {
-      "id": 78,
-      "title": "Volkswagen Golf 2016 GTE Auto Finance Available",
-      "year": 2016,
-      "price": 15990,
-      "price_was": 16990,
-      "on_offer": true,
-      "mileage": 77000,
-      "mileage_unit": "km",
-      "engine": "1.4L Petrol Plug-in Hybrid",
-      "transmission": "Auto",
-      "url": "https://carbarsale.ie/cars/78/2016-volkswagen-golf",
-      "make": "Volkswagen",
       "status": "Available"
     },
     {

@@ -1,7 +1,37 @@
 {
-  "scraped_at": "2026-12-05",
+  "scraped_at": "2026-12-06",
   "source": "https://carbarsale.ie/cars",
   "cars": [
+    {
+      "id": 125,
+      "title": "Toyota Prius 2017 1.8 Hybrid Auto luxury NCT 04.27",
+      "year": 2017,
+      "price": 9990,
+      "price_was": null,
+      "on_offer": false,
+      "mileage": 162000,
+      "mileage_unit": "mi",
+      "engine": "1.8L Petrol Hybrid",
+      "transmission": "Auto",
+      "url": "https://carbarsale.ie/cars/125/2017-toyota-prius",
+      "make": "Toyota",
+      "status": "Available"
+    },
+    {
+      "id": 63,
+      "title": "Mercedes C-Class AMG Line 2016 1.6 Diesel Auto",
+      "year": 2016,
+      "price": 15990,
+      "price_was": 16550,
+      "on_offer": true,
+      "mileage": 127000,
+      "mileage_unit": "km",
+      "engine": "1.6L Diesel",
+      "transmission": "Auto",
+      "url": "https://carbarsale.ie/cars/63/2016-mercedes-benz-c-class",
+      "make": "Mercedes",
+      "status": "Available"
+    },
     {
       "id": 141,
       "title": "Skoda Superb 2017 1.6 Diesel Auto NEW NCT LOW KM",
@@ -288,21 +318,6 @@
       "status": "Available"
     },
     {
-      "id": 125,
-      "title": "Toyota Prius 2017 1.8 Hybrid Auto luxury NCT 04.27",
-      "year": 2017,
-      "price": 9990,
-      "price_was": null,
-      "on_offer": false,
-      "mileage": 162000,
-      "mileage_unit": "mi",
-      "engine": "1.8L Petrol Hybrid",
-      "transmission": "Auto",
-      "url": "https://carbarsale.ie/cars/125/2017-toyota-prius",
-      "make": "Toyota",
-      "status": "Available"
-    },
-    {
       "id": 68,
       "title": "Audi A5 2017 S Line 2L Diesel NCT&amp;TAX",
       "year": 2017,
@@ -315,21 +330,6 @@
       "transmission": "",
       "url": "https://carbarsale.ie/cars/68/2017-audi-a5",
       "make": "Audi",
-      "status": "Available"
-    },
-    {
-      "id": 63,
-      "title": "Mercedes C-Class AMG Line 2016 1.6 Diesel Auto",
-      "year": 2016,
-      "price": 15990,
-      "price_was": 16550,
-      "on_offer": true,
-      "mileage": 127000,
-      "mileage_unit": "km",
-      "engine": "1.6L Diesel",
-      "transmission": "Auto",
-      "url": "https://carbarsale.ie/cars/63/2016-mercedes-benz-c-class",
-      "make": "Mercedes",
       "status": "Available"
     },
     {

@@ -2750,5 +2750,20 @@
     "carId": "-",
     "title": "-",
     "details": "No changes since last check."
+  },
+  {
+    "date": "2026-12-07",
+    "type": "New listing",
+    "carId": 144,
+    "title": "Audi e-tron 2020 50 Quattro Advance NCT LOW KM",
+    "details": "New listing added: Audi e-tron 2020 50 Quattro Advance NCT LOW KM - EUR 21990"
+  },
+  {
+    "date": "2026-12-07",
+    "type": "Sold",
+    "carId": 79,
+    "title": "Mercedes E-Class 2017 AMG 2.1L Diesel Auto NeW NCT",
+    "price": 19990,
+    "details": "No longer listed (sold or removed): Mercedes E-Class 2017 AMG 2.1L Diesel Auto NeW NCT - EUR 19990"
   }
 ]

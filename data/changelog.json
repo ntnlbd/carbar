@@ -2773,5 +2773,34 @@
     "title": "BMW 218 Diesel 2016 Luxury Auto FINANCE AVAILABLE",
     "price": 11550,
     "details": "No longer listed (sold or removed): BMW 218 Diesel 2016 Luxury Auto FINANCE AVAILABLE - EUR 11550"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "Price change",
+    "carId": 139,
+    "title": "Mazda3 2014 2.2L Diesel Manual Platinum NEW NCT/Ta",
+    "details": "Price changed: EUR 5750 -> EUR 5450"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "Offer",
+    "carId": 139,
+    "title": "Mazda3 2014 2.2L Diesel Manual Platinum NEW NCT/Ta",
+    "price": 5450,
+    "details": "On offer: EUR 5450 (down from EUR 5750)"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "Status change",
+    "carId": 143,
+    "title": "Mercedes E-Class 2014 AMG Sport 2.1L Diesel Auto",
+    "details": "Deposit taken"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "Status change",
+    "carId": 140,
+    "title": "VW Polo 2015 1.2 TSI 90hp Comfortline + Automatic",
+    "details": "Deposit taken"
   }
 ]

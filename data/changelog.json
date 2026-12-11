@@ -2357,7 +2357,9 @@
     "carId": 105,
     "title": "Tesla Model S 85 2015 NEW NCT 10.27",
     "price": 16550,
-    "details": "No longer listed (sold or removed): Tesla Model S 85 2015 NEW NCT 10.27 - EUR 16550"
+    "details": "No longer listed (sold or removed): Tesla Model S 85 2015 NEW NCT 10.27 - EUR 16550 [relisted 2026-12-11 \u2014 sale cancelled]",
+    "cancelled": true,
+    "cancelledOn": "2026-12-11"
   },
   {
     "date": "2026-11-11",
@@ -2802,5 +2804,12 @@
     "carId": 140,
     "title": "VW Polo 2015 1.2 TSI 90hp Comfortline + Automatic",
     "details": "Deposit taken"
+  },
+  {
+    "date": "2026-12-11",
+    "type": "Relisted",
+    "carId": 105,
+    "title": "Tesla Model S 85 2015 NEW NCT 10.27",
+    "details": "Back on site after being delisted (earlier sale cancelled): Tesla Model S 85 2015 NEW NCT 10.27"
   }
 ]

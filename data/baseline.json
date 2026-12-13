@@ -1,7 +1,52 @@
 {
-  "scraped_at": "2026-12-12",
+  "scraped_at": "2026-12-13",
   "source": "https://carbarsale.ie/cars",
   "cars": [
+    {
+      "id": 145,
+      "title": "Mazda6 2018 2.2L Diesel Executive Automatic NCT",
+      "year": 2018,
+      "price": 11990,
+      "price_was": 12550,
+      "on_offer": true,
+      "mileage": 185000,
+      "mileage_unit": "km",
+      "engine": "2.2L Diesel",
+      "transmission": "Automatic",
+      "url": "https://carbarsale.ie/cars/145/2018-mazda-mazda6",
+      "make": "Mazda6",
+      "status": "Available"
+    },
+    {
+      "id": 146,
+      "title": "Toyota Corolla 2019 1.5 Hybrid Luna Automatic",
+      "year": 2019,
+      "price": 11990,
+      "price_was": 12990,
+      "on_offer": true,
+      "mileage": 166000,
+      "mileage_unit": "km",
+      "engine": "1.5L Petrol Hybrid",
+      "transmission": "Automatic",
+      "url": "https://carbarsale.ie/cars/146/2019-toyota-corolla",
+      "make": "Toyota",
+      "status": "Available"
+    },
+    {
+      "id": 96,
+      "title": "Audi Q2 2017 1.6 Diesel Automatic NCT",
+      "year": 2017,
+      "price": 11999,
+      "price_was": 12990,
+      "on_offer": true,
+      "mileage": 135000,
+      "mileage_unit": "mi",
+      "engine": "1.6L Diesel",
+      "transmission": "Automatic",
+      "url": "https://carbarsale.ie/cars/96/2017-audi-q2",
+      "make": "Audi",
+      "status": "Available"
+    },
     {
       "id": 63,
       "title": "Mercedes C-Class AMG Line 2016 1.6 Diesel Auto",
@@ -151,21 +196,6 @@
       "url": "https://carbarsale.ie/cars/140/2015-volkswagen-polo",
       "make": "VW",
       "status": "Deposit Taken"
-    },
-    {
-      "id": 96,
-      "title": "Audi Q2 2017 1.6 Diesel Automatic NCT",
-      "year": 2017,
-      "price": 12990,
-      "price_was": 13550,
-      "on_offer": true,
-      "mileage": 135000,
-      "mileage_unit": "mi",
-      "engine": "1.6L Diesel",
-      "transmission": "Automatic",
-      "url": "https://carbarsale.ie/cars/96/2017-audi-q2",
-      "make": "Audi",
-      "status": "Available"
     },
     {
       "id": 120,
@@ -409,12 +439,12 @@
     }
   ],
   "stats": {
-    "total_cars": 27,
-    "available": 25,
+    "total_cars": 29,
+    "available": 27,
     "deposit_taken": 2,
-    "on_offer": 13,
-    "aum_available_eur": 290390,
-    "aum_all_eur": 309370,
-    "avg_price_eur": 11458
+    "on_offer": 15,
+    "aum_available_eur": 313379,
+    "aum_all_eur": 332359,
+    "avg_price_eur": 11461
   }
 }

@@ -2818,5 +2818,34 @@
     "carId": "-",
     "title": "-",
     "details": "No changes since last check."
+  },
+  {
+    "date": "2026-12-13",
+    "type": "New listing",
+    "carId": 145,
+    "title": "Mazda6 2018 2.2L Diesel Executive Automatic NCT",
+    "details": "New listing added: Mazda6 2018 2.2L Diesel Executive Automatic NCT - EUR 11990"
+  },
+  {
+    "date": "2026-12-13",
+    "type": "New listing",
+    "carId": 146,
+    "title": "Toyota Corolla 2019 1.5 Hybrid Luna Automatic",
+    "details": "New listing added: Toyota Corolla 2019 1.5 Hybrid Luna Automatic - EUR 11990"
+  },
+  {
+    "date": "2026-12-13",
+    "type": "Price change",
+    "carId": 96,
+    "title": "Audi Q2 2017 1.6 Diesel Automatic NCT",
+    "details": "Price changed: EUR 12990 -> EUR 11999"
+  },
+  {
+    "date": "2026-12-13",
+    "type": "Offer",
+    "carId": 96,
+    "title": "Audi Q2 2017 1.6 Diesel Automatic NCT",
+    "price": 11999,
+    "details": "On offer: EUR 11999 (down from EUR 12990)"
   }
 ]

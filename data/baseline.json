@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14",
+  "scraped_at": "2026-12-15",
   "source": "https://carbarsale.ie/cars",
   "cars": [
     {
@@ -15,6 +15,21 @@
       "transmission": "Auto",
       "url": "https://carbarsale.ie/cars/110/2011-mini-cooper",
       "make": "Mini",
+      "status": "Available"
+    },
+    {
+      "id": 146,
+      "title": "Toyota Corolla 2019 1.5 Hybrid Luna Auto NEW NCT",
+      "year": 2019,
+      "price": 11990,
+      "price_was": 12990,
+      "on_offer": true,
+      "mileage": 166000,
+      "mileage_unit": "km",
+      "engine": "1.5L Petrol Hybrid",
+      "transmission": "Auto",
+      "url": "https://carbarsale.ie/cars/146/2019-toyota-corolla",
+      "make": "Toyota",
       "status": "Available"
     },
     {
@@ -45,21 +60,6 @@
       "transmission": "Automatic",
       "url": "https://carbarsale.ie/cars/145/2018-mazda-mazda6",
       "make": "Mazda6",
-      "status": "Available"
-    },
-    {
-      "id": 146,
-      "title": "Toyota Corolla 2019 1.5 Hybrid Luna Automatic",
-      "year": 2019,
-      "price": 11990,
-      "price_was": 12990,
-      "on_offer": true,
-      "mileage": 166000,
-      "mileage_unit": "km",
-      "engine": "1.5L Petrol Hybrid",
-      "transmission": "Automatic",
-      "url": "https://carbarsale.ie/cars/146/2019-toyota-corolla",
-      "make": "Toyota",
       "status": "Available"
     },
     {

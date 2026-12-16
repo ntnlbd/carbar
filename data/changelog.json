@@ -2907,5 +2907,20 @@
     "title": "Peugeot 308 2014 1.2 Petrol Manual NEW NCT LOW KM",
     "price": 5550,
     "details": "No longer listed (sold or removed): Peugeot 308 2014 1.2 Petrol Manual NEW NCT LOW KM - EUR 5550"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "New listing",
+    "carId": 147,
+    "title": "Nissan Note 2019 1.2 Petrol Auto NEW NCT 360 camer",
+    "details": "New listing added: Nissan Note 2019 1.2 Petrol Auto NEW NCT 360 camer - EUR 9990"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "Sold",
+    "carId": 98,
+    "title": "Volkswagen Golf 2011 Estate 1.6 Diesel New NCT",
+    "price": 2990,
+    "details": "No longer listed (sold or removed): Volkswagen Golf 2011 Estate 1.6 Diesel New NCT - EUR 2990"
   }
 ]

@@ -2861,5 +2861,51 @@
     "carId": "-",
     "title": "-",
     "details": "No changes since last check."
+  },
+  {
+    "date": "2026-12-16",
+    "type": "Price change",
+    "carId": 96,
+    "title": "Audi Q2 2017 1.6 Diesel Automatic NCT",
+    "details": "Price changed: EUR 11999 -> EUR 12990"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "Offer ended",
+    "carId": 96,
+    "title": "Audi Q2 2017 1.6 Diesel Automatic NCT",
+    "price": 12990,
+    "details": "Offer ended: now EUR 12990 (was on offer from EUR 12990)"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "Price change",
+    "carId": 144,
+    "title": "Audi e-tron 2020 50 Quattro Advance NCT LOW KM",
+    "details": "Price changed: EUR 21990 -> EUR 20990"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "Offer",
+    "carId": 144,
+    "title": "Audi e-tron 2020 50 Quattro Advance NCT LOW KM",
+    "price": 20990,
+    "details": "On offer: EUR 20990 (down from EUR 21990)"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "Sold",
+    "carId": 82,
+    "title": "Audi A4 S Line Ultra 2017 Manual NEW NCT Belt Done",
+    "price": 12990,
+    "details": "No longer listed (sold or removed): Audi A4 S Line Ultra 2017 Manual NEW NCT Belt Done - EUR 12990"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "Sold",
+    "carId": 120,
+    "title": "Peugeot 308 2014 1.2 Petrol Manual NEW NCT LOW KM",
+    "price": 5550,
+    "details": "No longer listed (sold or removed): Peugeot 308 2014 1.2 Petrol Manual NEW NCT LOW KM - EUR 5550"
   }
 ]

@@ -2922,5 +2922,12 @@
     "title": "Volkswagen Golf 2011 Estate 1.6 Diesel New NCT",
     "price": 2990,
     "details": "No longer listed (sold or removed): Volkswagen Golf 2011 Estate 1.6 Diesel New NCT - EUR 2990"
+  },
+  {
+    "date": "2026-12-17",
+    "type": "Status change",
+    "carId": 124,
+    "title": "Jaguar XF 2018 R Sport 2L diesel 180hp NCT 01.28",
+    "details": "Deposit taken"
   }
 ]

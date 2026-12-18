@@ -2929,5 +2929,21 @@
     "carId": 124,
     "title": "Jaguar XF 2018 R Sport 2L diesel 180hp NCT 01.28",
     "details": "Deposit taken"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "Sold",
+    "carId": 110,
+    "title": "Mini Cooper 2011 JCW 2L Diesel Auto NCT LOW KM",
+    "price": 9990,
+    "details": "No longer listed (sold or removed): Mini Cooper 2011 JCW 2L Diesel Auto NCT LOW KM - EUR 9990"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "Sold",
+    "carId": 140,
+    "title": "VW Polo 2015 1.2 TSI 90hp Comfortline + Automatic",
+    "price": 8990,
+    "details": "No longer listed (sold or removed): VW Polo 2015 1.2 TSI 90hp Comfortline + Automatic - EUR 8990"
   }
 ]

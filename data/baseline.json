@@ -1,7 +1,67 @@
 {
-  "scraped_at": "2026-12-18",
+  "scraped_at": "2026-12-19",
   "source": "https://carbarsale.ie/cars",
   "cars": [
+    {
+      "id": 145,
+      "title": "Mazda6 2018 2.2L Diesel Executive Automatic NCT",
+      "year": 2018,
+      "price": 11990,
+      "price_was": 12550,
+      "on_offer": true,
+      "mileage": 185000,
+      "mileage_unit": "km",
+      "engine": "2.2L Diesel",
+      "transmission": "Automatic",
+      "url": "https://carbarsale.ie/cars/145/2018-mazda-mazda6",
+      "make": "Mazda6",
+      "status": "Available"
+    },
+    {
+      "id": 133,
+      "title": "Volkswagen Passat 2013 1.4 Tsi TrendLine Automatic",
+      "year": 2013,
+      "price": 8450,
+      "price_was": null,
+      "on_offer": false,
+      "mileage": 125000,
+      "mileage_unit": "km",
+      "engine": "1.4L Petrol",
+      "transmission": "Automatic",
+      "url": "https://carbarsale.ie/cars/133/2013-volkswagen-passat",
+      "make": "Volkswagen",
+      "status": "Available"
+    },
+    {
+      "id": 68,
+      "title": "Audi A5 2017 S Line 2L Diesel NCT&amp;TAX",
+      "year": 2017,
+      "price": 19990,
+      "price_was": 20990,
+      "on_offer": true,
+      "mileage": 166000,
+      "mileage_unit": "km",
+      "engine": "2.0L Diesel",
+      "transmission": "",
+      "url": "https://carbarsale.ie/cars/68/2017-audi-a5",
+      "make": "Audi",
+      "status": "Available"
+    },
+    {
+      "id": 24,
+      "title": "Mercedes B-Class 2014 1.8D NEW NCT",
+      "year": 2014,
+      "price": 7990,
+      "price_was": 8550,
+      "on_offer": true,
+      "mileage": 107000,
+      "mileage_unit": "mi",
+      "engine": "1.8L Diesel",
+      "transmission": "",
+      "url": "https://carbarsale.ie/cars/24/2014-mercedes-benz-b-class",
+      "make": "Mercedes",
+      "status": "Available"
+    },
     {
       "id": 64,
       "title": "Tesla Model X 2018 100D 100kWh NEW NCT",
@@ -76,21 +136,6 @@
       "url": "https://carbarsale.ie/cars/124/2018-jaguar-xf",
       "make": "Jaguar",
       "status": "Deposit Taken"
-    },
-    {
-      "id": 68,
-      "title": "Audi A5 2017 S Line 2L Diesel NCT&amp;TAX",
-      "year": 2017,
-      "price": 19990,
-      "price_was": 20990,
-      "on_offer": true,
-      "mileage": 166000,
-      "mileage_unit": "km",
-      "engine": "2.0L Diesel",
-      "transmission": "",
-      "url": "https://carbarsale.ie/cars/68/2017-audi-a5",
-      "make": "Audi",
-      "status": "Available"
     },
     {
       "id": 147,
@@ -183,21 +228,6 @@
       "status": "Available"
     },
     {
-      "id": 133,
-      "title": "Volkswagen Passat 2013 1.4 Tsi TrendLine Automatic",
-      "year": 2013,
-      "price": 8450,
-      "price_was": null,
-      "on_offer": false,
-      "mileage": 125000,
-      "mileage_unit": "km",
-      "engine": "1.4L Petrol",
-      "transmission": "Automatic",
-      "url": "https://carbarsale.ie/cars/133/2013-volkswagen-passat",
-      "make": "Volkswagen",
-      "status": "Available"
-    },
-    {
       "id": 141,
       "title": "Skoda Superb 2017 1.6 Diesel Auto NEW NCT LOW KM",
       "year": 2017,
@@ -225,21 +255,6 @@
       "transmission": "Auto",
       "url": "https://carbarsale.ie/cars/146/2019-toyota-corolla",
       "make": "Toyota",
-      "status": "Available"
-    },
-    {
-      "id": 145,
-      "title": "Mazda6 2018 2.2L Diesel Executive Automatic NCT",
-      "year": 2018,
-      "price": 11990,
-      "price_was": 12550,
-      "on_offer": true,
-      "mileage": 185000,
-      "mileage_unit": "km",
-      "engine": "2.2L Diesel",
-      "transmission": "Automatic",
-      "url": "https://carbarsale.ie/cars/145/2018-mazda-mazda6",
-      "make": "Mazda6",
       "status": "Available"
     },
     {
@@ -315,21 +330,6 @@
       "transmission": "",
       "url": "https://carbarsale.ie/cars/4/2013-bmw-1-series",
       "make": "BMW",
-      "status": "Available"
-    },
-    {
-      "id": 24,
-      "title": "Mercedes B-Class 2014 1.8D NEW NCT",
-      "year": 2014,
-      "price": 7990,
-      "price_was": 8550,
-      "on_offer": true,
-      "mileage": 107000,
-      "mileage_unit": "mi",
-      "engine": "1.8L Diesel",
-      "transmission": "",
-      "url": "https://carbarsale.ie/cars/24/2014-mercedes-benz-b-class",
-      "make": "Mercedes",
       "status": "Available"
     },
     {

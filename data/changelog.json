@@ -2952,5 +2952,13 @@
     "carId": "-",
     "title": "-",
     "details": "No changes since last check."
+  },
+  {
+    "date": "2026-12-20",
+    "type": "Sold",
+    "carId": 143,
+    "title": "Mercedes E-Class 2014 AMG Sport 2.1L Diesel Auto",
+    "price": 9990,
+    "details": "No longer listed (sold or removed): Mercedes E-Class 2014 AMG Sport 2.1L Diesel Auto - EUR 9990"
   }
 ]

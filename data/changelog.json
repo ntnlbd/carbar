@@ -2545,7 +2545,9 @@
     "carId": 128,
     "title": "Toyota Yaris 2006 1L Petrol Automatic LOW KM",
     "price": 3990,
-    "details": "No longer listed (sold or removed): Toyota Yaris 2006 1L Petrol Automatic LOW KM - EUR 3990"
+    "details": "No longer listed (sold or removed): Toyota Yaris 2006 1L Petrol Automatic LOW KM - EUR 3990 [relisted 2026-12-22 \u2014 sale cancelled]",
+    "cancelled": true,
+    "cancelledOn": "2026-12-22"
   },
   {
     "date": "2026-11-19",
@@ -2967,5 +2969,28 @@
     "carId": "-",
     "title": "-",
     "details": "No changes since last check."
+  },
+  {
+    "date": "2026-12-22",
+    "type": "Relisted",
+    "carId": 128,
+    "title": "Toyota Yaris 2006 1L Petrol Automatic LOW KM",
+    "details": "Back on site after being delisted (earlier sale cancelled): Toyota Yaris 2006 1L Petrol Automatic LOW KM"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "Sold",
+    "carId": 124,
+    "title": "Jaguar XF 2018 R Sport 2L diesel 180hp NCT 01.28",
+    "price": 11990,
+    "details": "No longer listed (sold or removed): Jaguar XF 2018 R Sport 2L diesel 180hp NCT 01.28 - EUR 11990"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "Sold",
+    "carId": 125,
+    "title": "Toyota Prius 2017 1.8 Hybrid Auto luxury NCT 04.27",
+    "price": 9990,
+    "details": "No longer listed (sold or removed): Toyota Prius 2017 1.8 Hybrid Auto luxury NCT 04.27 - EUR 9990"
   }
 ]

@@ -1,7 +1,52 @@
 {
-  "scraped_at": "2026-12-24",
+  "scraped_at": "2026-12-25",
   "source": "https://carbarsale.ie/cars",
   "cars": [
+    {
+      "id": 96,
+      "title": "Audi Q2 2017 1.6 Diesel Automatic NCT",
+      "year": 2017,
+      "price": 12990,
+      "price_was": null,
+      "on_offer": false,
+      "mileage": 135000,
+      "mileage_unit": "mi",
+      "engine": "1.6L Diesel",
+      "transmission": "Automatic",
+      "url": "https://carbarsale.ie/cars/96/2017-audi-q2",
+      "make": "Audi",
+      "status": "Available"
+    },
+    {
+      "id": 74,
+      "title": "BMW 520D M SPORT GT 2014 GRAN TURISMO AUTO",
+      "year": 2014,
+      "price": 11990,
+      "price_was": null,
+      "on_offer": false,
+      "mileage": 137000,
+      "mileage_unit": "mi",
+      "engine": "2.0L Diesel",
+      "transmission": "Auto",
+      "url": "https://carbarsale.ie/cars/74/2014-bmw-5-series",
+      "make": "BMW",
+      "status": "Available"
+    },
+    {
+      "id": 144,
+      "title": "Audi e-tron 2020 50 Quattro Advance NCT LOW KM",
+      "year": 2020,
+      "price": 20990,
+      "price_was": 21990,
+      "on_offer": true,
+      "mileage": 90000,
+      "mileage_unit": "km",
+      "engine": "L Electric",
+      "transmission": "",
+      "url": "https://carbarsale.ie/cars/144/2020-audi-e-tron",
+      "make": "Audi",
+      "status": "Available"
+    },
     {
       "id": 68,
       "title": "Audi A5 2017 S Line 2L Diesel NCT&amp;TAX",
@@ -75,36 +120,6 @@
       "transmission": "",
       "url": "https://carbarsale.ie/cars/64/2018-tesla-model-x",
       "make": "Tesla",
-      "status": "Available"
-    },
-    {
-      "id": 96,
-      "title": "Audi Q2 2017 1.6 Diesel Automatic NCT",
-      "year": 2017,
-      "price": 12990,
-      "price_was": null,
-      "on_offer": false,
-      "mileage": 135000,
-      "mileage_unit": "mi",
-      "engine": "1.6L Diesel",
-      "transmission": "Automatic",
-      "url": "https://carbarsale.ie/cars/96/2017-audi-q2",
-      "make": "Audi",
-      "status": "Available"
-    },
-    {
-      "id": 74,
-      "title": "BMW 520D M SPORT GT 2014 GRAN TURISMO AUTO",
-      "year": 2014,
-      "price": 11990,
-      "price_was": null,
-      "on_offer": false,
-      "mileage": 137000,
-      "mileage_unit": "mi",
-      "engine": "2.0L Diesel",
-      "transmission": "Auto",
-      "url": "https://carbarsale.ie/cars/74/2014-bmw-5-series",
-      "make": "BMW",
       "status": "Available"
     },
     {
@@ -255,21 +270,6 @@
       "transmission": "",
       "url": "https://carbarsale.ie/cars/105/2015-tesla-model-s",
       "make": "Tesla",
-      "status": "Available"
-    },
-    {
-      "id": 144,
-      "title": "Audi e-tron 2020 50 Quattro Advance NCT LOW KM",
-      "year": 2020,
-      "price": 20990,
-      "price_was": 21990,
-      "on_offer": true,
-      "mileage": 90000,
-      "mileage_unit": "km",
-      "engine": "L Electric",
-      "transmission": "",
-      "url": "https://carbarsale.ie/cars/144/2020-audi-e-tron",
-      "make": "Audi",
       "status": "Available"
     },
     {
